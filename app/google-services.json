@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "586270340594",
+    "project_id": "luzinteligenteiot",
+    "storage_bucket": "luzinteligenteiot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586270340594:android:0bf1eed5cdb7070b4da76b",
+        "android_client_info": {
+          "package_name": "cl.inacap.luzinteligente"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDY1VpG38orWousBm5t630q6ecrgXBnvd0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
