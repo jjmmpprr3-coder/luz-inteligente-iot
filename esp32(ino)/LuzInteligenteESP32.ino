@@ -7,13 +7,10 @@
    - Detecta presencia con un sensor PIR (movimiento) o con un
      sensor ultrasónico HC-SR04 (distancia).
    - En modo AUTOMÁTICO enciende el LED cuando detecta a alguien
-     y lo apaga 10 segundos después de que ya no hay nadie.
+     y lo apaga 5 segundos después de que ya no hay nadie.
    - En modo MANUAL obedece las órdenes de la app (ON / OFF).
    - Se comunica con la app Android por Bluetooth Serial (SPP).
    - Cada mensaje lleva un checksum para verificar que llegó completo.
-   - Solo acepta órdenes si la app envía primero la clave correcta (AUTH).
-   - Si la app no está conectada, guarda las lecturas en memoria
-     (hasta 30) y las envía cuando la app se vuelve a conectar.
 
    Placa: ESP32 clásico (ESP32 Dev Module / WROOM-32).
    OJO: ESP32-S3, S2 y C3 NO tienen Bluetooth clásico y no sirven.
@@ -65,10 +62,10 @@ const char* CLAVE_APP  = "IOT2026";     // Debe ser IGUAL a la clave de la app (
 const int PIN_PIR  = 13;                // Salida del PIR
 const int PIN_TRIG = 5;                 // Ultrasónico: TRIG
 const int PIN_ECHO = 18;                // Ultrasónico: ECHO (con divisor de voltaje)
-const int PIN_LED  = 2;                 // Salida para el LED
+const int PIN_LED  = 27;                 // Salida para el LED
 
 const int DISTANCIA_PRESENCIA_CM = 50;          // Ultrasónico: hay presencia si algo está a menos de 50 cm
-const unsigned long TIEMPO_ENCENDIDO = 10000;   // En AUTO, el LED sigue 10 s encendido tras la última detección
+const unsigned long TIEMPO_ENCENDIDO = 5000;   // En AUTO, el LED sigue 10 s encendido tras la última detección
 
 const unsigned long INTERVALO_LECTURA = 300;    // Lee el sensor cada 0,3 s
 const unsigned long INTERVALO_ENVIO   = 3000;   // Envía o guarda un dato cada 3 s
